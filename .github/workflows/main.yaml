@@ -74,7 +74,7 @@ jobs:
         uses: docker/build-push-action@v6
         with:
           push: true
-          tags: julioraulcarranzaruiz/fastapi:{{ github.sha }}
+          tags: julioraulcarranzaruiz/fastapi:${{ github.sha }}
           context: "."
           file: "Dockerfile"
 
