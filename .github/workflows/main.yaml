@@ -27,7 +27,7 @@ jobs:
 
       - name: Run Data Procesing
         run: |
-          python src/data_preprocessing/run_processing.py \
+          python src/data/run_processing.py \
             --input data/raw/house_data.csv \
             --output data/processed/cleaned_house_data.csv
 
